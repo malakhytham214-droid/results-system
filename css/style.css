@@ -1,0 +1,4 @@
+body { background: #f4f6f9; }
+#errorBox:empty { display: none; }
+#errorBox { background: #fdecea; border: 1px solid #f5c2c0; border-radius: .5rem; padding: .75rem; }
+#studentsBox .item { padding: .4rem .6rem; border-bottom: 1px solid #eee; }
